@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Valentin – Ihre Hilfe aus der Nachbarschaft</title>
-  <meta name="description" content="Valentin hilft in der Nachbarschaft: Gartenarbeit, Gassi gehen, Einkaufshilfe, Möbel aufbauen und tragen sowie Technikhilfe.">
+  <title>Valentin – Hilfe in Blankenese</title>
+  <meta name="description" content="Valentin hilft in Blankenese: Gartenarbeit, Gassi gehen, Einkaufshilfe, Möbel aufbauen und tragen sowie Technikhilfe.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,132 +12,138 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#" class="logo">Valentin <span>· Hilfe aus der Nachbarschaft</span></a>
+      <a href="#" class="logo">Valentin<small>Hilfe in Blankenese</small></a>
       <nav aria-label="Hauptmenü">
-        <a href="#dienste">Meine Hilfe</a>
+        <a href="#hilfe">Meine Hilfe</a>
         <a href="#ueber-mich">Über mich</a>
-        <a href="#kontakt" class="nav-cta">Kontakt</a>
+        <a href="#kontakt">Kontakt</a>
       </nav>
     </div>
   </header>
 
   <main id="inhalt">
     <!-- Begrüßung -->
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-text">
-          <p class="eyebrow">Herzlich willkommen!</p>
-          <h1>Guten Tag, ich bin Valentin.<br>Ich helfe Ihnen gern.</h1>
+    <section class="intro">
+      <div class="container intro-inner">
+        <div>
+          <p class="kicker">Nachbarschaftshilfe in Blankenese</p>
+          <h1>Guten Tag,<br>ich bin Valentin.</h1>
           <p class="lead">
-            Ob im Garten, beim Einkaufen, mit dem Hund, bei Möbeln oder mit Handy und Computer:
-            Ich wohne hier in der Nachbarschaft und packe gern mit an. Freundlich, geduldig und zuverlässig.
+            Ich wohne hier im Viertel und helfe gern dort, wo eine zusätzliche Hand gebraucht wird:
+            im Garten, beim Einkauf, mit dem Hund, bei Möbeln oder mit Handy und Computer.
+            In Ruhe, verlässlich und zu fairen Preisen.
           </p>
-          <div class="hero-actions">
-            <a href="#kontakt" class="button">Jetzt unverbindlich anfragen</a>
-            <a href="#dienste" class="button button-ghost">Wobei ich helfe</a>
-          </div>
+          <p class="intro-call">
+            Am einfachsten rufen Sie mich an:<br>
+            <!-- PLATZHALTER: echte Telefonnummer -->
+            <a href="tel:+490000000000" class="phone">0000 000000</a>
+          </p>
         </div>
-        <!-- PLATZHALTER: Ersetze dieses Feld durch ein freundliches Foto von dir (z. B. bild.jpg). -->
-        <div class="photo" role="img" aria-label="Platz für ein Foto von Valentin">
-          <span>Ihr Foto<br>hier</span>
-        </div>
+        <!-- PLATZHALTER: Ersetze diesen Rahmen durch ein Foto von dir, z. B. <img src="foto.jpg" alt="Valentin">. -->
+        <figure class="portrait">
+          <div class="portrait-frame">Platz für<br>Ihr Foto</div>
+          <figcaption>Valentin, aus Blankenese</figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- Vertrauen -->
-    <section class="trust">
-      <div class="container trust-grid">
-        <div class="trust-item"><span aria-hidden="true">🏡</span><p><strong>Aus Ihrer Nachbarschaft</strong><br>Kurze Wege, persönlicher Kontakt.</p></div>
-        <div class="trust-item"><span aria-hidden="true">🤝</span><p><strong>Erst kennenlernen</strong><br>Wir besprechen alles in Ruhe vorab.</p></div>
-        <div class="trust-item"><span aria-hidden="true">💶</span><p><strong>Faire Preise</strong><br>Keine Vorkasse, keine versteckten Kosten.</p></div>
+    <!-- Zusagen -->
+    <section class="promises">
+      <div class="container">
+        <ul>
+          <li><strong>Aus der Nachbarschaft.</strong> Ich bin schnell bei Ihnen und kein Fremder.</li>
+          <li><strong>Erst kennenlernen.</strong> Wir besprechen alles in Ruhe, bevor ich anfange.</li>
+          <li><strong>Faire Preise.</strong> Keine Vorkasse und keine versteckten Kosten.</li>
+        </ul>
       </div>
     </section>
 
-    <!-- Dienste -->
-    <section id="dienste" class="section">
+    <!-- Hilfe -->
+    <section id="hilfe" class="section">
       <div class="container">
         <h2>Wobei ich Ihnen helfe</h2>
-        <p class="section-intro">Sprechen Sie mich einfach an, auch wenn Ihr Anliegen hier nicht steht.</p>
-        <div class="cards">
-          <article class="card">
-            <div class="icon" aria-hidden="true">🌿</div>
+        <p class="section-lead">Ihr Anliegen steht nicht dabei? Fragen Sie mich trotzdem gern.</p>
+
+        <ol class="services">
+          <li>
             <h3>Gartenarbeit</h3>
-            <p>Rasen mähen, Laub rechen, Unkraut jäten, Hecke schneiden.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">🐕</div>
+            <p>Rasen mähen, Laub rechen, Unkraut jäten und Hecken schneiden.</p>
+          </li>
+          <li>
             <h3>Gassi gehen</h3>
-            <p>Ich gehe mit Ihrem Hund spazieren, wenn es Ihnen gerade schwerfällt.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">🛒</div>
+            <p>Ich gehe mit Ihrem Hund an die Elbe, wenn es Ihnen gerade schwerfällt.</p>
+          </li>
+          <li>
             <h3>Einkaufshilfe</h3>
-            <p>Ich erledige Ihre Einkäufe und trage die schweren Taschen bis in die Wohnung.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">🛋️</div>
-            <h3>Möbel aufbauen &amp; tragen</h3>
-            <p>Neue Möbel zusammenbauen, umstellen oder in den Keller tragen.</p>
-          </article>
-          <article class="card card-wide">
-            <div class="icon" aria-hidden="true">📱</div>
+            <p>Ich erledige Ihre Besorgungen und trage die Taschen bis in die Wohnung, auch die Treppen hinauf.</p>
+          </li>
+          <li>
+            <h3>Möbel aufbauen und tragen</h3>
+            <p>Neue Möbel zusammenbauen, umstellen oder in den Keller bringen.</p>
+          </li>
+          <li>
             <h3>Technikhilfe</h3>
-            <p>Geduldige Hilfe mit Handy, iPad und Computer. Ich erkläre alles in Ruhe und so oft Sie möchten.</p>
-            <ul class="checklist">
+            <p>Geduldige Hilfe mit Handy, iPad und Computer. Ich erkläre alles so oft, wie Sie möchten.</p>
+            <ul class="details">
               <li>Handy oder Tablet einrichten, WhatsApp und Videoanrufe</li>
               <li>Computer, Drucker und Internet zum Laufen bringen</li>
               <li>Fotos übertragen und sichern</li>
               <li>Kleine persönliche Homepages erstellen</li>
             </ul>
-          </article>
-        </div>
+          </li>
+        </ol>
       </div>
     </section>
 
     <!-- Über mich -->
-    <section id="ueber-mich" class="section section-alt">
-      <div class="container about">
+    <section id="ueber-mich" class="section section-tint">
+      <div class="container narrow">
         <h2>Über mich</h2>
-        <!-- PLATZHALTER: Ersetze diesen Text durch deine eigenen Worte. -->
+        <!-- PLATZHALTER: Ersetze die Angaben in eckigen Klammern durch deine eigenen Worte. -->
         <p>
           Mein Name ist Valentin, ich bin <strong>[Alter]</strong> Jahre alt und wohne in
-          <strong>[Straße / Viertel]</strong>. Ich helfe gern anderen Menschen und weiß, wie gut es tut,
-          jemanden in der Nähe zu haben, auf den man sich verlassen kann.
+          <strong>[Straße / Teil von Blankenese]</strong>. Ich helfe gern anderen Menschen und weiß,
+          wie gut es tut, jemanden in der Nähe zu haben, auf den man sich verlassen kann.
         </p>
-        <p>
-          <strong>[Ein, zwei Sätze zu dir: z. B. Schule, Ausbildung oder Beruf, Hobbys, warum du das machst.]</strong>
-        </p>
+        <p><strong>[Ein, zwei Sätze zu dir: Schule, Ausbildung oder Beruf, Hobbys, warum du das machst.]</strong></p>
         <blockquote>
-          „Mir ist wichtig, dass Sie sich wohlfühlen. Deshalb nehme ich mir Zeit, höre zu und erledige alles so,
-          als wäre es für meine eigenen Großeltern.“
+          Mir ist wichtig, dass Sie sich wohlfühlen. Deshalb nehme ich mir Zeit, höre zu
+          und erledige alles so, als wäre es für meine eigenen Großeltern.
         </blockquote>
       </div>
     </section>
 
     <!-- Kontakt -->
-    <section id="kontakt" class="section">
-      <div class="container">
+    <section id="kontakt" class="section contact">
+      <div class="container narrow">
         <h2>So erreichen Sie mich</h2>
-        <p class="section-intro">Rufen Sie einfach an. Ich melde mich garantiert zurück.</p>
-        <!-- PLATZHALTER: Trage hier deine echten Kontaktdaten ein. -->
-        <div class="contact">
-          <a class="contact-big" href="tel:+490000000000">
-            <span aria-hidden="true">📞</span>
-            <span><small>Anrufen</small>0000 000000</span>
-          </a>
-          <a class="contact-big" href="mailto:deine-email@example.com">
-            <span aria-hidden="true">✉️</span>
-            <span><small>E-Mail schreiben</small>deine-email@example.com</span>
-          </a>
-          <p class="contact-note">Erreichbar meist <strong>[Wochentage und Uhrzeiten]</strong>. Einsatzgebiet: <strong>[Viertel / Straßen]</strong>.</p>
-        </div>
+        <p class="section-lead">Rufen Sie einfach an oder schreiben Sie mir. Ich melde mich zuverlässig zurück.</p>
+        <!-- PLATZHALTER: echte Kontaktdaten eintragen -->
+        <dl class="contact-list">
+          <div>
+            <dt>Telefon</dt>
+            <dd><a href="tel:+490000000000">0000 000000</a></dd>
+          </div>
+          <div>
+            <dt>E-Mail</dt>
+            <dd><a href="mailto:deine-email@example.com">deine-email@example.com</a></dd>
+          </div>
+          <div>
+            <dt>Erreichbar</dt>
+            <dd>[Wochentage und Uhrzeiten]</dd>
+          </div>
+          <div>
+            <dt>Gebiet</dt>
+            <dd>Blankenese und Umgebung</dd>
+          </div>
+        </dl>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Valentin · Hilfe aus der Nachbarschaft</p>
+      <p>Valentin · Nachbarschaftshilfe in Hamburg-Blankenese</p>
     </div>
   </footer>
 </body>
