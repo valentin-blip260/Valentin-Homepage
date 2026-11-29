@@ -174,6 +174,7 @@ h2 { font-size: 1.8rem; margin: 0 0 10px; }
   line-height: 1.5;
 }
 .services h3 { margin: 0 0 6px; font-size: 1.3rem; }
+.service-emoji { display: inline-block; margin-right: 12px; font-size: 1.5rem; vertical-align: -0.1em; }
 .services p { margin: 0; color: var(--muted); max-width: 40em; }
 .details { margin: 12px 0 0; padding-left: 1.1em; color: var(--muted); }
 .details li { margin-bottom: 4px; }
