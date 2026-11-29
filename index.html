@@ -31,15 +31,13 @@
           <p class="kicker">Nachbarschaftshilfe in Blankenese</p>
           <h1>Guten Tag,<br>ich bin Valentin.</h1>
           <p class="lead">
-            Ich wohne hier im Viertel und helfe gern dort, wo eine zusätzliche Hand gebraucht wird:
-            im Garten, beim Einkauf, mit dem Hund, bei Möbeln oder mit Handy und Computer.
-            In Ruhe, verlässlich und zu fairen Preisen.
+            Ich helfe Ihnen gern im Alltag: im Garten, beim Einkauf, mit dem Hund,
+            bei Möbeln und mit Handy oder Computer. Verlässlich und zu fairen Preisen.
           </p>
-          <p class="intro-call">
-            Am einfachsten rufen Sie mich an:<br>
-            <!-- PLATZHALTER: echte Telefonnummer -->
-            <a href="tel:+490000000000" class="phone">0000 000000</a>
-          </p>
+          <div class="actions">
+            <a href="#kontakt" class="btn btn-primary">Jetzt anfragen</a>
+            <a href="#hilfe" class="btn btn-secondary">Wobei ich helfe</a>
+          </div>
         </div>
         <!-- PLATZHALTER: Ersetze diesen Rahmen durch ein Foto von dir, z. B. <img src="foto.jpg" alt="Valentin">. -->
         <figure class="portrait">
@@ -64,34 +62,28 @@
     <section id="hilfe" class="section">
       <div class="container">
         <h2>Wobei ich Ihnen helfe</h2>
-        <p class="section-lead">Ihr Anliegen steht nicht dabei? Fragen Sie mich trotzdem gern.</p>
+        <p class="section-lead">Etwas anderes? Fragen Sie mich einfach.</p>
 
         <ol class="services">
           <li>
             <h3>Gartenarbeit<span class="service-emoji" aria-hidden="true">🌳</span></h3>
-            <p>Rasen mähen, Laub rechen, Unkraut jäten und Hecken schneiden.</p>
+            <p>Rasen mähen, Laub rechen, Unkraut jäten, Hecke schneiden.</p>
           </li>
           <li>
             <h3>Gassi gehen<span class="service-emoji" aria-hidden="true">🐕</span></h3>
-            <p>Ich gehe mit Ihrem Hund an die Elbe, wenn es Ihnen gerade schwerfällt.</p>
+            <p>Ich gehe mit Ihrem Hund an die Elbe.</p>
           </li>
           <li>
             <h3>Einkaufshilfe<span class="service-emoji" aria-hidden="true">🛒</span></h3>
-            <p>Ich erledige Ihre Besorgungen und trage die Taschen bis in die Wohnung, auch die Treppen hinauf.</p>
+            <p>Ich kaufe für Sie ein und trage alles bis in die Wohnung.</p>
           </li>
           <li>
             <h3>Möbel aufbauen und tragen<span class="service-emoji" aria-hidden="true">🛋️</span></h3>
-            <p>Neue Möbel zusammenbauen, umstellen oder in den Keller bringen.</p>
+            <p>Zusammenbauen, umstellen oder in den Keller tragen.</p>
           </li>
           <li>
             <h3>Technikhilfe<span class="service-emoji" aria-hidden="true">📱</span></h3>
-            <p>Geduldige Hilfe mit Handy, iPad und Computer. Ich erkläre alles so oft, wie Sie möchten.</p>
-            <ul class="details">
-              <li>Handy oder Tablet einrichten, WhatsApp und Videoanrufe</li>
-              <li>Computer, Drucker und Internet zum Laufen bringen</li>
-              <li>Fotos übertragen und sichern</li>
-              <li>Kleine persönliche Homepages erstellen</li>
-            </ul>
+            <p>Handy, iPad, Computer, Drucker, WhatsApp, Fotos und kleine Homepages. Ich erkläre alles in Ruhe.</p>
           </li>
         </ol>
       </div>
@@ -119,17 +111,15 @@
     <section id="kontakt" class="section contact has-photo">
       <div class="container narrow">
         <h2>So erreichen Sie mich</h2>
-        <p class="section-lead">Rufen Sie einfach an oder schreiben Sie mir. Ich melde mich zuverlässig zurück.</p>
-        <!-- PLATZHALTER: echte Kontaktdaten eintragen -->
+        <p class="section-lead">Rufen Sie an oder schreiben Sie mir. Ich melde mich zuverlässig zurück.</p>
+        <!-- Telefon und E-Mail stehen absichtlich nicht hier im Text, damit Spam-Programme sie nicht finden.
+             Sie werden erst beim Antippen angezeigt. Die echten Angaben stehen in kontakt.js. -->
+        <div class="reveal">
+          <button type="button" class="btn btn-primary" data-reveal="tel">Telefonnummer anzeigen</button>
+          <button type="button" class="btn btn-light" data-reveal="mail">E-Mail-Adresse anzeigen</button>
+        </div>
+        <noscript><p>Bitte aktivieren Sie JavaScript, um Telefonnummer und E-Mail-Adresse zu sehen.</p></noscript>
         <dl class="contact-list">
-          <div>
-            <dt>Telefon</dt>
-            <dd><a href="tel:+490000000000">0000 000000</a></dd>
-          </div>
-          <div>
-            <dt>E-Mail</dt>
-            <dd><a href="mailto:deine-email@example.com">deine-email@example.com</a></dd>
-          </div>
           <div>
             <dt>Erreichbar</dt>
             <dd>[Wochentage und Uhrzeiten]</dd>
@@ -148,5 +138,6 @@
       <p>Valentin · Nachbarschaftshilfe in Hamburg-Blankenese</p>
     </div>
   </footer>
+  <script src="kontakt.js"></script>
 </body>
 </html>
