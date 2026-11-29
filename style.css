@@ -377,20 +377,30 @@ blockquote {
   inset: 0;
   background: url("bilder/elbufer-lichter.jpg") center 60% / cover no-repeat;
   mix-blend-mode: screen;
-  opacity: 0.15;
+  opacity: 0.1;
   pointer-events: none;
-  animation: lichter 7s ease-in-out infinite alternate;
+  animation: lichter 5s ease-in-out infinite alternate;
+  /* links hinter dem Text nicht aufhellen, damit alles lesbar bleibt */
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 38%, #000 62%);
+          mask-image: linear-gradient(90deg, transparent 0%, transparent 38%, #000 62%);
 }
 @keyframes lichter {
-  from { opacity: 0.12; }
-  to   { opacity: 0.6; }
+  from { opacity: 0.1; }
+  to   { opacity: 1; }
 }
 @media (max-width: 760px) {
   .intro.has-photo::before {
     background-image: url("bilder/elbufer-lichter-klein.jpg");
     background-position: 70% center;
+    -webkit-mask-image: none;
+            mask-image: none;
+    animation-name: lichter-handy;
+  }
+  @keyframes lichter-handy {
+    from { opacity: 0.1; }
+    to   { opacity: 0.6; }
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .intro.has-photo::before { animation: none; opacity: 0.3; }
+  .intro.has-photo::before { animation: none; opacity: 0.6; }
 }
