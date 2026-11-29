@@ -340,3 +340,21 @@ blockquote {
   gap: 16px 28px;
 }
 .cta-box p { margin: 0; flex: 1 1 320px; }
+
+/* Große Blickfang-Überschrift über die ganze Breite */
+.hero-title {
+  font-size: clamp(2.3rem, 6.4vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  margin: 0 0 32px;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.6), 0 4px 24px rgba(0,0,0,0.45);
+  hyphens: manual;
+}
+.hero-title span { display: block; color: #f3b57a; }
+@media (max-width: 760px) {
+  .hero-title { font-size: 2.2rem; margin-bottom: 24px; }
+}
+.intro.has-photo .intro-inner { align-items: start; }
+.intro.has-photo .portrait { max-width: 300px; justify-self: end; }
