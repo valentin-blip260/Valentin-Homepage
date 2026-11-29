@@ -358,3 +358,31 @@ blockquote {
 }
 .intro.has-photo .intro-inner { align-items: start; }
 .intro.has-photo .portrait { max-width: 300px; justify-self: end; }
+
+/* Sanftes Schimmern der Lichter im Elbufer-Foto (Hanghäuser, Anleger, Spiegelungen).
+   Eine zweite Ebene mit nur den Lichtern wird langsam heller und wieder dunkler. */
+.intro.has-photo { position: relative; isolation: isolate; }
+.intro.has-photo > .container { position: relative; z-index: 1; }
+.intro.has-photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("bilder/elbufer-lichter.jpg") center 60% / cover no-repeat;
+  mix-blend-mode: screen;
+  opacity: 0.15;
+  pointer-events: none;
+  animation: lichter 7s ease-in-out infinite alternate;
+}
+@keyframes lichter {
+  from { opacity: 0.12; }
+  to   { opacity: 0.6; }
+}
+@media (max-width: 760px) {
+  .intro.has-photo::before {
+    background-image: url("bilder/elbufer-lichter-klein.jpg");
+    background-position: 70% center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro.has-photo::before { animation: none; opacity: 0.3; }
+}
