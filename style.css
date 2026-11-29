@@ -226,3 +226,57 @@ blockquote {
   .site-header { position: relative; }
   nav { margin-left: 0; }
 }
+
+/* Fotos als Hintergrund: Elbufer oben, Maler am Elbstrand beim Kontakt.
+   Eine dunkle Schicht darüber hält den Text gut lesbar. */
+.has-photo { background-size: cover; background-repeat: no-repeat; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,0.55); }
+.has-photo h1, .has-photo h2 { color: #fff; }
+.has-photo .lead, .has-photo .intro-call, .has-photo .section-lead { color: rgba(255,255,255,0.92); }
+.has-photo a { color: #fff; }
+.has-photo a:focus-visible { outline-color: #f3b57a; }
+
+.intro.has-photo {
+  border-bottom: 0;
+  padding: 96px 0 88px;
+  background-image:
+    linear-gradient(90deg, rgba(20,32,52,0.88) 0%, rgba(20,32,52,0.6) 45%, rgba(20,32,52,0.05) 100%),
+    url("bilder/elbufer.jpg");
+  background-position: center 60%;
+}
+.has-photo .kicker { color: #f3b57a; }
+.has-photo .phone { color: #fff; border-bottom-color: #f3b57a; }
+.has-photo .portrait-frame {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.6);
+  outline-color: rgba(255,255,255,0.35);
+  color: #fff;
+  backdrop-filter: blur(2px);
+}
+.has-photo .portrait figcaption { color: rgba(255,255,255,0.85); }
+
+.contact.has-photo {
+  padding: 96px 0;
+  background-image:
+    linear-gradient(rgba(16,22,34,0.45), rgba(16,22,34,0.7)),
+    url("bilder/maler.jpg");
+  background-position: center 45%;
+}
+.has-photo .contact-list { border-top-color: rgba(255,255,255,0.35); }
+.has-photo .contact-list > div { border-bottom-color: rgba(255,255,255,0.35); }
+.has-photo .contact-list dt { color: #f3b57a; }
+
+@media (max-width: 760px) {
+  .intro.has-photo {
+    padding: 56px 0;
+    background-image:
+      linear-gradient(rgba(20,32,52,0.62), rgba(20,32,52,0.82)),
+      url("bilder/elbufer-klein.jpg");
+    background-position: 70% center;
+  }
+  .contact.has-photo {
+    padding: 64px 0;
+    background-image:
+      linear-gradient(rgba(16,22,34,0.55), rgba(16,22,34,0.78)),
+      url("bilder/maler-klein.jpg");
+  }
+}
