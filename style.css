@@ -367,40 +367,49 @@ blockquote {
 .intro.has-photo .intro-inner { align-items: start; }
 .intro.has-photo .portrait { max-width: 300px; justify-self: end; }
 
-/* Sanftes Schimmern der Lichter im Elbufer-Foto (Hanghäuser, Anleger, Spiegelungen).
-   Eine zweite Ebene mit nur den Lichtern wird langsam heller und wieder dunkler. */
+/* Lichter im Elbufer-Foto flackern leicht wie Laternen.
+   Die Lichter sind auf drei Ebenen verteilt, die jeweils unregelmäßig
+   und zeitversetzt etwas heller und dunkler werden. */
 .intro.has-photo { position: relative; isolation: isolate; }
 .intro.has-photo > .container { position: relative; z-index: 1; }
-.intro.has-photo::before {
-  content: "";
+.lichter {
   position: absolute;
   inset: 0;
-  background: url("bilder/elbufer-lichter.jpg") center 60% / cover no-repeat;
-  mix-blend-mode: screen;
-  opacity: 0.1;
   pointer-events: none;
-  animation: lichter 5s ease-in-out infinite alternate;
+  mix-blend-mode: screen;
   /* links hinter dem Text nicht aufhellen, damit alles lesbar bleibt */
   -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 38%, #000 62%);
           mask-image: linear-gradient(90deg, transparent 0%, transparent 38%, #000 62%);
 }
-@keyframes lichter {
-  from { opacity: 0.1; }
-  to   { opacity: 1; }
+.lichter span {
+  position: absolute;
+  inset: 0;
+  background: center 60% / cover no-repeat;
+  mix-blend-mode: screen;
+  opacity: 0.7;
+}
+.lichter span:nth-child(1) { background-image: url("bilder/lichter-1.jpg"); animation: flackern-a 3.7s ease-in-out infinite; }
+.lichter span:nth-child(2) { background-image: url("bilder/lichter-2.jpg"); animation: flackern-b 4.3s ease-in-out infinite 0.8s; }
+.lichter span:nth-child(3) { background-image: url("bilder/lichter-3.jpg"); animation: flackern-c 5.1s ease-in-out infinite 1.6s; }
+@keyframes flackern-a {
+  0%, 100% { opacity: 0.75; } 18% { opacity: 0.95; } 24% { opacity: 0.6; }
+  31% { opacity: 0.85; } 55% { opacity: 0.7; } 70% { opacity: 1; } 78% { opacity: 0.65; }
+}
+@keyframes flackern-b {
+  0%, 100% { opacity: 0.8; } 12% { opacity: 0.6; } 20% { opacity: 0.9; }
+  46% { opacity: 0.7; } 52% { opacity: 1; } 60% { opacity: 0.75; } 85% { opacity: 0.9; }
+}
+@keyframes flackern-c {
+  0%, 100% { opacity: 0.7; } 25% { opacity: 0.9; } 38% { opacity: 0.65; }
+  44% { opacity: 0.95; } 67% { opacity: 0.75; } 80% { opacity: 0.6; } 88% { opacity: 0.85; }
 }
 @media (max-width: 760px) {
-  .intro.has-photo::before {
-    background-image: url("bilder/elbufer-lichter-klein.jpg");
-    background-position: 70% center;
-    -webkit-mask-image: none;
-            mask-image: none;
-    animation-name: lichter-handy;
-  }
-  @keyframes lichter-handy {
-    from { opacity: 0.1; }
-    to   { opacity: 0.6; }
-  }
+  .lichter { -webkit-mask-image: none; mask-image: none; opacity: 0.6; }
+  .lichter span { background-position: 70% center; }
+  .lichter span:nth-child(1) { background-image: url("bilder/lichter-1-klein.jpg"); }
+  .lichter span:nth-child(2) { background-image: url("bilder/lichter-2-klein.jpg"); }
+  .lichter span:nth-child(3) { background-image: url("bilder/lichter-3-klein.jpg"); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .intro.has-photo::before { animation: none; opacity: 0.6; }
+  .lichter span { animation: none; opacity: 0.75; }
 }
