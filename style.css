@@ -6,7 +6,11 @@
   --paper: #fbfaf7;
   --tint: #eef0ee;
   --line: #cfd4d6;
-  --red: #a3302b;   /* wie der Leuchtturm, sparsam eingesetzt */
+  --red: #a3302b;
+  /* Nur drei Rundungen auf der ganzen Seite */
+  --rund-klein: 6px;     /* kleine Dinge: Fokusrahmen, Sprunglink */
+  --rund-mittel: 14px;   /* Flächen: Kacheln, Kästen, Fotorahmen */
+  --rund-voll: 999px;    /* Knöpfe */   /* wie der Leuchtturm, sparsam eingesetzt */
   --text: #1a1a1a;
   --muted: #444;
   --serif: "Libre Baskerville", Georgia, "Times New Roman", serif;
@@ -29,10 +33,10 @@ body {
 .narrow { max-width: 720px; }
 
 a { color: var(--navy); text-underline-offset: 3px; }
-a:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; border-radius: var(--rund-klein); }
 
 .skip-link { position: absolute; left: -9999px; }
-.skip-link:focus { left: 16px; top: 16px; background: #fff; padding: 10px 14px; z-index: 10; }
+.skip-link:focus { border-radius: var(--rund-klein); left: 16px; top: 16px; background: #fff; padding: 10px 14px; z-index: 10; }
 
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--navy); }
 
@@ -108,6 +112,7 @@ h1 {
 
 .portrait { margin: 0; }
 .portrait-frame {
+  border-radius: var(--rund-mittel);
   aspect-ratio: 4 / 5;
   background: var(--tint);
   border: 1px solid var(--line);
@@ -160,6 +165,8 @@ h2 { font-size: 1.8rem; margin: 0 0 10px; }
   gap: 18px;
 }
 .services > li {
+  border-radius: var(--rund-mittel);
+  overflow: hidden;
   counter-increment: s;
   background: #fff;
   border: 1px solid var(--line);
@@ -188,7 +195,7 @@ h2 { font-size: 1.8rem; margin: 0 0 10px; }
   font-size: 1.05rem;
   min-height: 56px;
   padding: 14px 28px;
-  border-radius: 6px;
+  border-radius: var(--rund-voll);
   border: 2px solid transparent;
   text-decoration: none;
   cursor: pointer;
@@ -329,6 +336,7 @@ blockquote {
 .hello { font-family: var(--serif); font-size: 1.35rem; margin: 0 0 14px; color: #fff; }
 .cta-line { margin: 0 0 18px; font-weight: 600; color: #f3b57a; }
 .cta-box {
+  border-radius: var(--rund-mittel);
   margin-top: 28px;
   padding: 24px 26px;
   background: var(--navy);
