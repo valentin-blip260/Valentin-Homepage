@@ -62,7 +62,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--navy); }
   text-transform: uppercase;
   opacity: 0.8;
 }
-nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-left: auto; }
+.header-ship { width: 72px; height: auto; display: block; }
 nav a {
   color: #fff;
   text-decoration: none;
@@ -220,4 +221,7 @@ blockquote {
   .promises ul { grid-template-columns: 1fr; }
   .section { padding: 52px 0; }
   .contact-list > div { grid-template-columns: 1fr; gap: 2px; }
+  .header-ship { position: absolute; top: 14px; right: 16px; width: 56px; }
+  .site-header { position: relative; }
+  nav { margin-left: 0; }
 }
