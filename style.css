@@ -149,35 +149,60 @@ h1 {
 h2 { font-size: 1.8rem; margin: 0 0 10px; }
 .section-lead { color: var(--muted); margin: 0 0 40px; }
 
-/* Hilfe: nummerierte Liste statt Kacheln */
+/* Hilfe: kompakte Kacheln, damit man wenig scrollen muss */
 .services {
   list-style: none;
   counter-reset: s;
   margin: 0;
   padding: 0;
-  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
 }
 .services > li {
   counter-increment: s;
-  display: grid;
-  grid-template-columns: 3.2rem 1fr;
-  column-gap: 20px;
-  padding: 26px 0;
-  border-bottom: 1px solid var(--line);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--navy);
+  padding: 22px 22px 24px;
 }
 .services > li::before {
   content: counter(s, decimal-leading-zero);
-  grid-row: 1 / span 3;
+  display: block;
   font-family: var(--serif);
-  font-size: 1.3rem;
+  font-size: 1rem;
   color: var(--red);
-  line-height: 1.5;
+  margin-bottom: 4px;
 }
-.services h3 { margin: 0 0 6px; font-size: 1.3rem; }
-.service-emoji { display: inline-block; margin-left: 12px; font-size: 1.5rem; vertical-align: -0.1em; }
-.services p { margin: 0; color: var(--muted); max-width: 40em; }
-.details { margin: 12px 0 0; padding-left: 1.1em; color: var(--muted); }
-.details li { margin-bottom: 4px; }
+.services h3 { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.3; }
+.service-emoji { display: inline-block; margin-left: 10px; font-size: 1.4rem; vertical-align: -0.1em; }
+.services p { margin: 0; color: var(--muted); }
+
+/* Große Knöpfe */
+.actions, .reveal { display: flex; flex-wrap: wrap; gap: 14px; }
+.reveal { margin: 0 0 32px; }
+.btn {
+  display: inline-block;
+  font: inherit;
+  font-weight: 600;
+  font-size: 1.05rem;
+  min-height: 56px;
+  padding: 14px 28px;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  text-decoration: none;
+  cursor: pointer;
+  text-shadow: none;
+  line-height: 1.3;
+}
+.btn-primary { background: #f3b57a; color: #1b2b44 !important; border-color: #f3b57a; }
+.btn-primary:hover { background: #f7c999; }
+.btn-secondary { background: transparent; color: #fff; border-color: rgba(255,255,255,0.85); }
+.btn-secondary:hover { background: rgba(255,255,255,0.12); }
+.btn-light, .has-photo a.btn-light { background: #fff; color: var(--navy); border-color: #fff; }
+.btn-light:hover { background: #eef0ee; }
+.btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+a.btn.revealed { font-size: 1.2rem; overflow-wrap: anywhere; max-width: 100%; }
 
 /* Über mich */
 .section-tint p { margin: 0 0 18px; }
@@ -218,9 +243,13 @@ blockquote {
   html { font-size: 112.5%; } /* 18px */
   .intro { padding: 40px 0; }
   .intro-inner { grid-template-columns: 1fr; gap: 36px; }
-  .portrait { max-width: 260px; }
   .promises ul { grid-template-columns: 1fr; }
   .section { padding: 52px 0; }
+  .services { grid-template-columns: 1fr; gap: 12px; }
+  .services > li { padding: 16px 18px 18px; }
+  .btn { width: 100%; text-align: center; }
+  a.btn.revealed { font-size: 0.95rem; padding: 14px 10px; }
+  .portrait { max-width: 180px; }
   .contact-list > div { grid-template-columns: 1fr; gap: 2px; }
   .header-ship { position: absolute; top: 14px; right: 16px; width: 56px; }
   .site-header { position: relative; }
@@ -279,4 +308,14 @@ blockquote {
       linear-gradient(rgba(16,22,34,0.55), rgba(16,22,34,0.78)),
       url("bilder/maler-klein.jpg");
   }
+}
+
+@media (min-width: 761px) and (max-width: 980px) {
+  .services { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 981px) {
+  /* 3 oben, 2 breite unten */
+  .services { grid-template-columns: repeat(6, 1fr); }
+  .services > li { grid-column: span 2; }
+  .services > li:nth-child(4), .services > li:nth-child(5) { grid-column: span 3; }
 }
