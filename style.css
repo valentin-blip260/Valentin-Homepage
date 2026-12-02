@@ -334,7 +334,7 @@ blockquote {
     background-image:
       linear-gradient(rgba(20,32,52,0.62), rgba(20,32,52,0.82)),
       url("bilder/elbufer-klein.jpg");
-    background-position: 70% center;
+    background-position: 95% center;
   }
   .contact.has-photo {
     padding: 64px 0;
@@ -426,7 +426,7 @@ blockquote {
 }
 @media (max-width: 760px) {
   .lichter { -webkit-mask-image: none; mask-image: none; opacity: 0.7; }
-  .lichter span { background-position: 70% center; }
+  .lichter span { background-position: 95% center; }
   .lichter span:nth-child(1) { background-image: url("bilder/licht-1-klein.jpg"); }
   .lichter span:nth-child(2) { background-image: url("bilder/licht-2-klein.jpg"); }
   .lichter span:nth-child(3) { background-image: url("bilder/licht-3-klein.jpg"); }
