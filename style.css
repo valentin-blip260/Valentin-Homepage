@@ -152,7 +152,9 @@ h2 { font-size: 1.8rem; margin: 0 0 10px; }
   display: flex; flex-wrap: wrap; gap: 10px 40px;
   border-bottom: 1px solid rgba(27,43,68,0.2);
 }
-.promises li { flex: 1 1 300px; color: var(--muted); }
+.promises li { flex: 1 1 300px; color: var(--muted); display: flex; gap: 14px; align-items: flex-start; }
+.promise-icon { flex: 0 0 auto; padding-top: 2px; }
+.promises .promise-icon svg { stroke: var(--navy); width: 34px; height: 34px; }
 .promises strong { color: var(--navy); font-family: var(--serif); font-weight: 400; font-size: 1.1rem; display: block; }
 
 /* Hilfe: links Überschrift und Aufruf, rechts die Liste mit Symbolen */
@@ -166,10 +168,13 @@ h2 { font-size: 1.8rem; margin: 0 0 10px; }
 .service-icon {
   flex: 0 0 64px; height: 64px;
   display: flex; align-items: center; justify-content: center;
-  font-size: 1.75rem;
-  background: #fff;
+  background: var(--navy);
   border-radius: var(--rund-voll);
-  box-shadow: 0 0 0 1px rgba(27,43,68,0.12);
+}
+.service-icon svg, .promise-icon svg {
+  width: 40px; height: 40px;
+  fill: none; stroke: #f3b57a; stroke-width: 1.5;
+  stroke-linecap: round; stroke-linejoin: round;
 }
 .services h3 { margin: 4px 0 4px; font-size: 1.3rem; line-height: 1.3; }
 .services p { margin: 0; color: var(--muted); }
@@ -177,7 +182,12 @@ h2 { font-size: 1.8rem; margin: 0 0 10px; }
 /* Über mich: Foto links, Text rechts, Eckdaten als ruhige Zeile */
 .ueber { background: var(--himmel); }
 .ueber-inner { display: grid; grid-template-columns: 300px 1fr; gap: 56px; align-items: start; }
-.ueber-foto { margin: 0; }
+.ueber-foto { margin: 0 14px 14px 0; position: relative; }
+.ueber-foto::after {
+  content: ""; position: absolute; inset: 14px -14px -14px 14px;
+  border: 2px solid #e8995a; border-radius: var(--rund-mittel); z-index: 0;
+}
+.ueber-foto .foto-rahmen { position: relative; z-index: 1; }
 .foto-rahmen {
   aspect-ratio: 4 / 5;
   border-radius: var(--rund-mittel);
@@ -206,7 +216,8 @@ h2 { font-size: 1.8rem; margin: 0 0 10px; }
   .services { margin-bottom: 32px; }
   .nachsatz, .hilfe-kopf .btn { order: 2; }
   .services { gap: 22px; }
-  .service-icon { flex-basis: 52px; height: 52px; font-size: 1.45rem; }
+  .service-icon { flex-basis: 52px; height: 52px; }
+  .service-icon svg { width: 34px; height: 34px; }
   .services h3 { font-size: 1.15rem; margin-top: 2px; }
   .services p { font-size: 0.95rem; }
   .ueber-foto { max-width: 220px; }
