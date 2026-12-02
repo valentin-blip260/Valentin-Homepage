@@ -6,7 +6,7 @@
   <title>Valentin – Hilfe in Blankenese</title>
   <meta name="description" content="Valentin hilft in Blankenese: Gartenarbeit, Gassi gehen, Einkaufshilfe, Möbel aufbauen und tragen sowie Technikhilfe.">
   <link rel="icon" type="image/png" href="bilder/favicon.png">
-  <link rel="stylesheet" href="style.css?v=19">
+  <link rel="stylesheet" href="style.css?v=20">
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -43,11 +43,6 @@
             <a href="#hilfe" class="btn btn-secondary">Wobei ich helfe</a>
           </div>
         </div>
-        <!-- PLATZHALTER: Ersetze diesen Rahmen durch ein Foto von dir, z. B. <img src="foto.jpg" alt="Valentin">. -->
-        <figure class="portrait">
-          <div class="portrait-frame">Platz für<br>Ihr Foto</div>
-          <figcaption>Valentin, aus Blankenese</figcaption>
-        </figure>
       </div>
     </section>
 
@@ -61,45 +56,62 @@
       </div>
     </section>
 
-    <!-- Hilfe: wie ein Aushang, eine Liste statt Kacheln -->
+    <!-- Hilfe: links Überschrift und Aufruf, rechts die Liste -->
     <section id="hilfe" class="section hilfe">
-      <div class="container">
-        <h2>Wobei ich Ihnen helfe</h2>
-        <p class="section-lead">Etwas anderes? Fragen Sie mich einfach.</p>
-
-        <ol class="services">
-          <li>
-            <h3>Gartenarbeit<span class="service-emoji" aria-hidden="true">🌳</span></h3>
-            <p>Rasen mähen, Laub rechen, Unkraut jäten, Hecke schneiden.</p>
-          </li>
-          <li>
-            <h3>Gassi gehen<span class="service-emoji" aria-hidden="true">🐕</span></h3>
-            <p>Ich gehe mit Ihrem Hund an die Elbe.</p>
-          </li>
-          <li>
-            <h3>Einkaufshilfe<span class="service-emoji" aria-hidden="true">🛒</span></h3>
-            <p>Ich kaufe für Sie ein und trage alles bis in die Wohnung.</p>
-          </li>
-          <li>
-            <h3>Möbel aufbauen und tragen<span class="service-emoji" aria-hidden="true">🛋️</span></h3>
-            <p>Zusammenbauen, umstellen oder in den Keller tragen.</p>
-          </li>
-          <li>
-            <h3>Technikhilfe<span class="service-emoji" aria-hidden="true">📱</span></h3>
-            <p>Handy, iPad, Computer, Drucker, WhatsApp, Fotos und kleine Homepages. Ich erkläre alles in Ruhe.</p>
-          </li>
-        </ol>
-
-        <div class="nachsatz">
-          <p><strong>Ist etwas für Sie dabei?</strong> Rufen Sie mich gern an oder schreiben Sie mir, wir besprechen alles ganz in Ruhe und unverbindlich.</p>
+      <div class="container hilfe-inner">
+        <div class="hilfe-kopf">
+          <h2>Wobei ich Ihnen helfe</h2>
+          <p class="section-lead">Etwas anderes? Fragen Sie mich einfach.</p>
+          <p class="nachsatz"><strong>Ist etwas für Sie dabei?</strong> Rufen Sie mich gern an oder schreiben Sie mir, wir besprechen alles ganz in Ruhe und unverbindlich.</p>
           <a href="#kontakt" class="btn btn-primary">Jetzt anfragen</a>
         </div>
+        <ul class="services">
+          <li>
+            <span class="service-icon" aria-hidden="true">🌳</span>
+            <div>
+              <h3>Gartenarbeit</h3>
+              <p>Rasen mähen, Laub rechen, Unkraut jäten, Hecke schneiden.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-icon" aria-hidden="true">🐕</span>
+            <div>
+              <h3>Gassi gehen</h3>
+              <p>Ich gehe mit Ihrem Hund an die Elbe.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-icon" aria-hidden="true">🛒</span>
+            <div>
+              <h3>Einkaufshilfe</h3>
+              <p>Ich kaufe für Sie ein und trage alles bis in die Wohnung.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-icon" aria-hidden="true">🛋️</span>
+            <div>
+              <h3>Möbel aufbauen und tragen</h3>
+              <p>Zusammenbauen, umstellen oder in den Keller tragen.</p>
+            </div>
+          </li>
+          <li>
+            <span class="service-icon" aria-hidden="true">📱</span>
+            <div>
+              <h3>Technikhilfe</h3>
+              <p>Handy, iPad, Computer, Drucker, WhatsApp, Fotos und kleine Homepages. Ich erkläre alles in Ruhe.</p>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- Über mich: wie ein kurzer Brief, daneben ein kleiner Steckbrief -->
+    <!-- Über mich: Foto links, Text rechts -->
     <section id="ueber-mich" class="section ueber">
       <div class="container ueber-inner">
+        <!-- FOTO: Rahmen ersetzen durch <img src="bilder/valentin.jpg" alt="Valentin"> -->
+        <figure class="ueber-foto">
+          <div class="foto-rahmen">Hier kommt<br>bald ein Foto</div>
+        </figure>
         <div class="brief">
           <h2>Über mich</h2>
           <p>
@@ -111,14 +123,14 @@
             Mir ist wichtig, dass Sie sich wohlfühlen. Deshalb nehme ich mir Zeit, höre zu
             und erledige alles so, als wäre es für meine eigenen Großeltern.
           </p>
+          <dl class="fakten">
+            <div><dt>Alter</dt><dd>15 Jahre</dd></div>
+            <div><dt>Schule</dt><dd>Marion Dönhoff Gymnasium</dd></div>
+            <div><dt>Hobby</dt><dd>Sport</dd></div>
+            <div><dt>Zuhause</dt><dd>Blankenese</dd></div>
+          </dl>
           <p class="gruss">Ihr Valentin</p>
         </div>
-        <dl class="steckbrief">
-          <div><dt>Alter</dt><dd>15 Jahre</dd></div>
-          <div><dt>Schule</dt><dd>Marion Dönhoff Gymnasium</dd></div>
-          <div><dt>Hobby</dt><dd>Sport</dd></div>
-          <div><dt>Zuhause</dt><dd>Blankenese</dd></div>
-        </dl>
       </div>
     </section>
 
@@ -153,6 +165,6 @@
       <p>Valentin · Nachbarschaftshilfe in Hamburg-Blankenese</p>
     </div>
   </footer>
-  <script src="kontakt.js?v=19"></script>
+  <script src="kontakt.js?v=20"></script>
 </body>
 </html>
