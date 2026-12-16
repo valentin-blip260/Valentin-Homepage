@@ -411,32 +411,6 @@ a.btn.revealed { font-size: 1.2rem; overflow-wrap: anywhere; max-width: 100%; }
   .lichter span { animation: none; opacity: 0.6; }
 }
 
-/* Anrufen immer griffbereit: Knopf oben, auf dem Handy feste Leiste unten */
-nav a.nav-anruf {
-  display: inline-flex; align-items: center; gap: 8px;
-  background: #f3b57a; color: var(--navy); border-radius: var(--rund-voll);
-  padding: 6px 18px; border-bottom: 0;
-}
-nav a.nav-anruf:hover { background: #f7c999; }
-.nav-anruf svg, .anruf-leiste svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.anruf-leiste { display: none; }
-@media (max-width: 760px) {
-  nav a.nav-anruf { display: none; }
-  .anruf-leiste {
-    display: grid; grid-template-columns: 1.4fr 1fr; gap: 10px;
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
-    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
-    background: rgba(27,43,68,0.97); box-shadow: 0 -4px 18px rgba(0,0,0,0.25);
-  }
-  .anruf-leiste a {
-    display: flex; align-items: center; justify-content: center; gap: 8px;
-    min-height: 54px; border-radius: var(--rund-voll); font-weight: 700; font-size: 1.05rem; text-decoration: none;
-  }
-  .leiste-tel { background: #f3b57a; color: var(--navy); }
-  .leiste-mail { background: #fff; color: var(--navy); }
-  body { padding-bottom: 80px; }
-}
-
 /* So läuft es ab + Häufige Fragen */
 .ablauf { background: var(--paper); }
 .schritte { list-style: none; margin: 0 0 56px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; counter-reset: s; position: relative; }
