@@ -17,6 +17,18 @@ var EMAIL = ['Valentin.blankenese', 'gmail.com'];
     link.focus();
   }
 
+  // Knöpfe "Anrufen" und "Schreiben" oben und in der Leiste unten:
+  // Die Adresse wird erst beim Antippen eingesetzt, dann wählt das Handy direkt.
+  document.querySelectorAll('[data-direkt]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      if (link.dataset.direkt === 'tel') {
+        link.href = 'tel:+49' + TELEFON.join('').replace(/^0/, '');
+      } else {
+        link.href = 'mai' + 'lto:' + EMAIL[0] + '@' + EMAIL[1];
+      }
+    });
+  });
+
   document.querySelectorAll('[data-reveal]').forEach(function (knopf) {
     knopf.addEventListener('click', function () {
       if (knopf.dataset.reveal === 'tel') {

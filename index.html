@@ -6,7 +6,7 @@
   <title>Valentin – Hilfe in Blankenese</title>
   <meta name="description" content="Valentin hilft in Blankenese: Gartenarbeit, Gassi gehen, Einkaufshilfe, Möbel aufbauen und tragen sowie Technikhilfe.">
   <link rel="icon" type="image/png" href="bilder/favicon.png">
-  <link rel="stylesheet" href="style.css?v=23">
+  <link rel="stylesheet" href="style.css?v=24">
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -18,6 +18,7 @@
         <a href="#hilfe">Meine Hilfe</a>
         <a href="#ueber-mich">Über mich</a>
         <a href="#kontakt">Kontakt</a>
+        <a href="#kontakt" class="nav-anruf" data-direkt="tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Anrufen</a>
       </nav>
       <img src="bilder/schiff-weiss.png" alt="" class="header-ship" width="72" height="48">
     </div>
@@ -100,6 +101,27 @@
       </div>
     </section>
 
+
+    <!-- So läuft es ab + Häufige Fragen -->
+    <section id="ablauf" class="section ablauf">
+      <div class="container">
+        <h2>So einfach geht's</h2>
+        <p class="section-lead">In drei Schritten zu Ihrer Hilfe, ganz ohne Verpflichtung.</p>
+        <ol class="schritte">
+          <li><span class="nr">1</span><h3>Sie melden sich</h3><p>Ein kurzer Anruf oder eine Nachricht genügt. Sagen Sie mir einfach, wobei Sie Hilfe brauchen.</p></li>
+          <li><span class="nr">2</span><h3>Wir lernen uns kennen</h3><p>Ich komme vorbei, wir besprechen alles in Ruhe und vereinbaren einen Termin und den Preis.</p></li>
+          <li><span class="nr">3</span><h3>Ich helfe Ihnen</h3><p>Pünktlich und sorgfältig. Bezahlt wird erst danach, wenn Sie zufrieden sind.</p></li>
+        </ol>
+        <h3 class="fragen-titel">Häufige Fragen</h3>
+        <div class="fragen">
+          <details open><summary>Was kostet Ihre Hilfe?</summary><p>[PREIS, z. B. 12 € pro Stunde]. Bei kleinen Aufgaben einigen wir uns vorher auf einen festen Betrag.</p></details>
+          <details><summary>Wie bezahle ich?</summary><p>Ganz einfach bar nach getaner Arbeit oder per Überweisung.</p></details>
+          <details><summary>Wann haben Sie Zeit?</summary><p>Nachmittags nach der Schule, am Wochenende und in den Ferien.</p></details>
+          <details><summary>Wissen Ihre Eltern Bescheid?</summary><p>Ja. Meine Eltern wissen, wo ich helfe, und sind bei Fragen gern auch für Sie erreichbar.</p></details>
+        </div>
+      </div>
+    </section>
+
     <!-- Über mich: Foto links, Text rechts -->
     <section id="ueber-mich" class="section ueber">
       <div class="container ueber-inner">
@@ -143,7 +165,7 @@
         <dl class="contact-list">
           <div>
             <dt>Erreichbar</dt>
-            <dd>[Wochentage und Uhrzeiten]</dd>
+            <dd>Mo bis Fr ab 15 Uhr, Sa ganztags</dd>
           </div>
           <div>
             <dt>Gebiet</dt>
@@ -154,11 +176,16 @@
     </section>
   </main>
 
+  <div class="anruf-leiste" role="region" aria-label="Schnell Kontakt aufnehmen">
+    <a href="#kontakt" class="leiste-tel" data-direkt="tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Anrufen</a>
+    <a href="#kontakt" class="leiste-mail" data-direkt="mail"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>Schreiben</a>
+  </div>
+
   <footer class="site-footer">
     <div class="container">
       <p>Valentin · Nachbarschaftshilfe in Hamburg-Blankenese</p>
     </div>
   </footer>
-  <script src="kontakt.js?v=23"></script>
+  <script src="kontakt.js?v=24"></script>
 </body>
 </html>
