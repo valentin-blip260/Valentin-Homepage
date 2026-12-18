@@ -6,7 +6,7 @@
   <title>Valentin – Hilfe in Blankenese</title>
   <meta name="description" content="Valentin hilft in Blankenese: Gartenarbeit, Gassi gehen, Einkaufshilfe, Möbel aufbauen und tragen sowie Technikhilfe.">
   <link rel="icon" type="image/png" href="bilder/favicon.png">
-  <link rel="stylesheet" href="style.css?v=26">
+  <link rel="stylesheet" href="style.css?v=27">
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -34,7 +34,7 @@
         <div>
           <p class="cta-line">Rufen Sie mich an oder schreiben Sie mir, ich freue mich auf Sie!</p>
           <div class="actions">
-            <a href="#anfrage" class="btn btn-primary">Jetzt anfragen</a>
+            <a href="#kontakt" class="btn btn-primary" data-direkt="mail">Jetzt anfragen</a>
             <a href="#hilfe" class="btn btn-secondary">Wobei ich helfe</a>
           </div>
         </div>
@@ -46,7 +46,7 @@
       <div class="container saison-inner">
         <span class="saison-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/><path d="M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5"/></svg></span>
         <p><strong>Jetzt im Winter:</strong> Ich räume Ihren Gehweg von Schnee und Eis, trage den Weihnachtsbaum nach Hause und stelle ihn auf.</p>
-        <a href="#anfrage" class="saison-link">Anfragen</a>
+        <a href="#kontakt" class="saison-link" data-direkt="mail">Anfragen</a>
       </div>
     </section>
 
@@ -67,7 +67,7 @@
           <h2>Wobei ich Ihnen helfe</h2>
           <p class="section-lead">Etwas anderes? Fragen Sie mich einfach.</p>
           <p class="nachsatz"><strong>Ist etwas für Sie dabei?</strong> Rufen Sie mich gern an oder schreiben Sie mir, wir besprechen alles ganz in Ruhe und unverbindlich.</p>
-          <a href="#anfrage" class="btn btn-primary">Jetzt anfragen</a>
+          <a href="#kontakt" class="btn btn-primary" data-direkt="mail">Jetzt anfragen</a>
         </div>
         <ul class="services">
           <li>
@@ -167,26 +167,6 @@
           <button type="button" class="btn btn-light" data-reveal="mail">E-Mail-Adresse anzeigen</button>
         </div>
         <noscript><p>Bitte aktivieren Sie JavaScript, um Telefonnummer und E-Mail-Adresse zu sehen.</p></noscript>
-        <!-- Anfrage-Zettel: öffnet beim Absenden eine fertig ausgefüllte E-Mail an mich (siehe kontakt.js) -->
-        <form class="zettel" id="anfrage">
-          <h3>Oder schreiben Sie mir direkt hier</h3>
-          <fieldset>
-            <legend>Wobei brauchen Sie Hilfe?</legend>
-            <div class="wahl">
-              <label><input type="checkbox" name="hilfe" value="Gartenarbeit"> Garten</label>
-              <label><input type="checkbox" name="hilfe" value="Gassi gehen"> Gassi gehen</label>
-              <label><input type="checkbox" name="hilfe" value="Einkaufshilfe"> Einkaufen</label>
-              <label><input type="checkbox" name="hilfe" value="Möbel"> Möbel</label>
-              <label><input type="checkbox" name="hilfe" value="Technikhilfe"> Technik</label>
-              <label><input type="checkbox" name="hilfe" value="Etwas anderes"> Etwas anderes</label>
-            </div>
-          </fieldset>
-          <label class="feld">Ihr Name<input type="text" name="name" autocomplete="name" required></label>
-          <label class="feld">Wie erreiche ich Sie? <small>(Telefon oder E-Mail)</small><input type="text" name="erreichbar" autocomplete="tel" required></label>
-          <label class="feld">Was soll ich wissen? <small>(freiwillig)</small><textarea name="nachricht" rows="3"></textarea></label>
-          <button type="submit" class="btn btn-primary">Anfrage absenden</button>
-          <p class="zettel-hinweis">Es öffnet sich Ihr E-Mail-Programm mit der fertigen Nachricht. Ich melde mich innerhalb von einem Tag bei Ihnen.</p>
-        </form>
         <dl class="contact-list">
           <div>
             <dt>Erreichbar</dt>
@@ -206,6 +186,6 @@
       <p>Valentin · Nachbarschaftshilfe in Hamburg-Blankenese</p>
     </div>
   </footer>
-  <script src="kontakt.js?v=26"></script>
+  <script src="kontakt.js?v=27"></script>
 </body>
 </html>

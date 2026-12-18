@@ -17,23 +17,13 @@ var EMAIL = ['Valentin.blankenese', 'gmail.com'];
     link.focus();
   }
 
-  // Anfrage-Zettel: setzt aus den Angaben eine E-Mail zusammen und öffnet sie.
-  var zettel = document.getElementById('anfrage');
-  if (zettel) {
-    zettel.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var hilfe = Array.prototype.map.call(zettel.querySelectorAll('input[name="hilfe"]:checked'), function (k) { return k.value; });
-      var text =
-        'Hallo Valentin,\n\n' +
-        'ich brauche Hilfe bei: ' + (hilfe.length ? hilfe.join(', ') : '(bitte ergänzen)') + '\n\n' +
-        (zettel.nachricht.value.trim() ? zettel.nachricht.value.trim() + '\n\n' : '') +
-        'Name: ' + zettel.name.value.trim() + '\n' +
-        'So erreichen Sie mich: ' + zettel.erreichbar.value.trim() + '\n';
-      window.location.href = 'mai' + 'lto:' + EMAIL[0] + '@' + EMAIL[1] +
-        '?subject=' + encodeURIComponent('Anfrage über die Homepage') +
-        '&body=' + encodeURIComponent(text);
+  // Knöpfe "Jetzt anfragen": öffnen direkt eine E-Mail an mich.
+  // Die Adresse wird erst beim Antippen eingesetzt.
+  document.querySelectorAll('[data-direkt]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      link.href = 'mai' + 'lto:' + EMAIL[0] + '@' + EMAIL[1] + '?subject=' + encodeURIComponent('Anfrage über die Homepage');
     });
-  }
+  });
 
   document.querySelectorAll('[data-reveal]').forEach(function (knopf) {
     knopf.addEventListener('click', function () {
