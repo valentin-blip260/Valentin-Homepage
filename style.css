@@ -408,15 +408,9 @@ a.btn.revealed { font-size: 1.2rem; overflow-wrap: anywhere; max-width: 100%; }
 .schritte p { margin: 0; color: var(--muted); }
 .fragen-titel { font-size: 1.4rem; margin: 0 0 14px; }
 .fragen { border-top: 1px solid var(--line); }
-.fragen details { border-bottom: 1px solid var(--line); }
-.fragen summary {
-  cursor: pointer; list-style: none; padding: 18px 40px 18px 0; position: relative;
-  font-family: var(--serif); font-size: 1.15rem; color: var(--navy);
-}
-.fragen summary::-webkit-details-marker { display: none; }
-.fragen summary::after { content: "+"; position: absolute; right: 6px; top: 12px; font-size: 1.6rem; color: #e8995a; }
-.fragen details[open] summary::after { content: "–"; }
-.fragen details p { margin: 0 0 18px; color: var(--muted); }
+.frage { border-bottom: 1px solid var(--line); padding: 16px 0; }
+.frage h4 { margin: 0 0 4px; font-family: var(--serif); font-size: 1.15rem; font-weight: 700; color: var(--navy); }
+.frage p { margin: 0; color: var(--muted); }
 @media (max-width: 760px) {
   .schritte { grid-template-columns: 1fr; gap: 26px; }
   .schritte::before { top: 30px; bottom: 30px; left: 29px; right: auto; border-top: 0; border-left: 2px dashed #e8995a; }
