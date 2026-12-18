@@ -6,7 +6,7 @@
   <title>Valentin – Hilfe in Blankenese</title>
   <meta name="description" content="Valentin hilft in Blankenese: Gartenarbeit, Gassi gehen, Einkaufshilfe, Möbel aufbauen und tragen sowie Technikhilfe.">
   <link rel="icon" type="image/png" href="bilder/favicon.png">
-  <link rel="stylesheet" href="style.css?v=24">
+  <link rel="stylesheet" href="style.css?v=26">
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -34,10 +34,19 @@
         <div>
           <p class="cta-line">Rufen Sie mich an oder schreiben Sie mir, ich freue mich auf Sie!</p>
           <div class="actions">
-            <a href="#kontakt" class="btn btn-primary">Jetzt anfragen</a>
+            <a href="#anfrage" class="btn btn-primary">Jetzt anfragen</a>
             <a href="#hilfe" class="btn btn-secondary">Wobei ich helfe</a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Gerade aktuell: Text je nach Jahreszeit austauschen -->
+    <section class="saison">
+      <div class="container saison-inner">
+        <span class="saison-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/><path d="M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5"/></svg></span>
+        <p><strong>Jetzt im Winter:</strong> Ich räume Ihren Gehweg von Schnee und Eis, trage den Weihnachtsbaum nach Hause und stelle ihn auf.</p>
+        <a href="#anfrage" class="saison-link">Anfragen</a>
       </div>
     </section>
 
@@ -58,7 +67,7 @@
           <h2>Wobei ich Ihnen helfe</h2>
           <p class="section-lead">Etwas anderes? Fragen Sie mich einfach.</p>
           <p class="nachsatz"><strong>Ist etwas für Sie dabei?</strong> Rufen Sie mich gern an oder schreiben Sie mir, wir besprechen alles ganz in Ruhe und unverbindlich.</p>
-          <a href="#kontakt" class="btn btn-primary">Jetzt anfragen</a>
+          <a href="#anfrage" class="btn btn-primary">Jetzt anfragen</a>
         </div>
         <ul class="services">
           <li>
@@ -100,6 +109,27 @@
       </div>
     </section>
 
+
+    <!-- So läuft es ab + Häufige Fragen -->
+    <section id="ablauf" class="section ablauf">
+      <div class="container">
+        <h2>So einfach geht's</h2>
+        <p class="section-lead">In drei Schritten zu Ihrer Hilfe, ganz ohne Verpflichtung.</p>
+        <ol class="schritte">
+          <li><span class="nr">1</span><h3>Sie melden sich</h3><p>Ein kurzer Anruf oder eine Nachricht genügt. Sagen Sie mir einfach, wobei Sie Hilfe brauchen.</p></li>
+          <li><span class="nr">2</span><h3>Wir lernen uns kennen</h3><p>Ich komme vorbei, wir besprechen alles in Ruhe und vereinbaren einen Termin und den Preis.</p></li>
+          <li><span class="nr">3</span><h3>Ich helfe Ihnen</h3><p>Pünktlich und sorgfältig. Bezahlt wird erst danach, wenn Sie zufrieden sind.</p></li>
+        </ol>
+        <h3 class="fragen-titel">Häufige Fragen</h3>
+        <div class="fragen">
+          <details open><summary>Was kostet Ihre Hilfe?</summary><p>Das besprechen wir in Ruhe beim Kennenlernen, je nach Aufgabe. Sie wissen also immer vorher, was es kostet.</p></details>
+          <details><summary>Wie bezahle ich?</summary><p>Ganz einfach bar nach getaner Arbeit oder per Überweisung.</p></details>
+          <details><summary>Wann haben Sie Zeit?</summary><p>Nachmittags nach der Schule, am Wochenende und in den Ferien.</p></details>
+          <details><summary>Wissen Ihre Eltern Bescheid?</summary><p>Ja. Meine Eltern wissen, wo ich helfe, und sind bei Fragen gern auch für Sie erreichbar.</p></details>
+        </div>
+      </div>
+    </section>
+
     <!-- Über mich -->
     <section id="ueber-mich" class="section ueber">
       <div class="container ueber-inner">
@@ -137,10 +167,30 @@
           <button type="button" class="btn btn-light" data-reveal="mail">E-Mail-Adresse anzeigen</button>
         </div>
         <noscript><p>Bitte aktivieren Sie JavaScript, um Telefonnummer und E-Mail-Adresse zu sehen.</p></noscript>
+        <!-- Anfrage-Zettel: öffnet beim Absenden eine fertig ausgefüllte E-Mail an mich (siehe kontakt.js) -->
+        <form class="zettel" id="anfrage">
+          <h3>Oder schreiben Sie mir direkt hier</h3>
+          <fieldset>
+            <legend>Wobei brauchen Sie Hilfe?</legend>
+            <div class="wahl">
+              <label><input type="checkbox" name="hilfe" value="Gartenarbeit"> Garten</label>
+              <label><input type="checkbox" name="hilfe" value="Gassi gehen"> Gassi gehen</label>
+              <label><input type="checkbox" name="hilfe" value="Einkaufshilfe"> Einkaufen</label>
+              <label><input type="checkbox" name="hilfe" value="Möbel"> Möbel</label>
+              <label><input type="checkbox" name="hilfe" value="Technikhilfe"> Technik</label>
+              <label><input type="checkbox" name="hilfe" value="Etwas anderes"> Etwas anderes</label>
+            </div>
+          </fieldset>
+          <label class="feld">Ihr Name<input type="text" name="name" autocomplete="name" required></label>
+          <label class="feld">Wie erreiche ich Sie? <small>(Telefon oder E-Mail)</small><input type="text" name="erreichbar" autocomplete="tel" required></label>
+          <label class="feld">Was soll ich wissen? <small>(freiwillig)</small><textarea name="nachricht" rows="3"></textarea></label>
+          <button type="submit" class="btn btn-primary">Anfrage absenden</button>
+          <p class="zettel-hinweis">Es öffnet sich Ihr E-Mail-Programm mit der fertigen Nachricht. Ich melde mich innerhalb von einem Tag bei Ihnen.</p>
+        </form>
         <dl class="contact-list">
           <div>
             <dt>Erreichbar</dt>
-            <dd>[Wochentage und Uhrzeiten]</dd>
+            <dd>Mo bis Fr ab 15 Uhr, Sa ganztags</dd>
           </div>
           <div>
             <dt>Gebiet</dt>
@@ -156,6 +206,6 @@
       <p>Valentin · Nachbarschaftshilfe in Hamburg-Blankenese</p>
     </div>
   </footer>
-  <script src="kontakt.js?v=24"></script>
+  <script src="kontakt.js?v=26"></script>
 </body>
 </html>
