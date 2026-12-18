@@ -442,3 +442,44 @@ body { font-weight: 500; }
   .contact.has-photo { background-image: linear-gradient(rgba(10,14,22,0.88), rgba(10,14,22,0.92)), url("bilder/maler-klein.jpg"); }
   .lichter { opacity: 0.25; }
 }
+
+/* Gerade aktuell (Jahreszeit) */
+.saison { background: #ffc993; color: var(--navy); }
+.saison-inner { display: flex; align-items: center; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
+.saison-icon svg { width: 36px; height: 36px; fill: none; stroke: var(--navy); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; display: block; }
+.saison p { margin: 0; flex: 1; }
+.saison-link { font-weight: 700; color: var(--navy); white-space: nowrap; border-bottom: 2px solid var(--navy); text-decoration: none; }
+@media (max-width: 760px) {
+  .saison-inner { flex-wrap: wrap; align-items: flex-start; }
+  .saison p { flex: 1 1 200px; }
+  .saison-link { margin-left: 52px; }
+}
+
+/* Anfrage-Zettel beim Kontakt */
+.zettel {
+  background: #fff; color: var(--text); text-shadow: none;
+  border-radius: var(--rund-mittel); padding: 28px; margin: 0 0 36px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+.zettel h3 { margin: 0 0 16px; font-size: 1.35rem; font-weight: 700; color: var(--navy); }
+.zettel fieldset { border: 0; margin: 0 0 18px; padding: 0; }
+.zettel legend { font-weight: 700; margin-bottom: 10px; }
+.wahl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.wahl label {
+  display: flex; align-items: center; gap: 10px; cursor: pointer;
+  border: 2px solid var(--line); border-radius: var(--rund-mittel); padding: 10px 12px; font-weight: 600;
+}
+.wahl label:has(input:checked) { border-color: var(--navy); background: #fff3e6; }
+.wahl input { width: 24px; height: 24px; accent-color: var(--navy); margin: 0; }
+.feld { display: block; font-weight: 700; margin: 0 0 16px; }
+.feld small { font-weight: 400; color: var(--muted); }
+.feld input, .feld textarea {
+  display: block; width: 100%; margin-top: 6px; font: inherit; font-weight: 500;
+  padding: 12px 14px; border: 2px solid #8a94a3; border-radius: var(--rund-klein); background: #fff; color: var(--text);
+}
+.zettel .btn { width: 100%; text-align: center; }
+.zettel-hinweis { margin: 12px 0 0; text-align: center; color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 760px) {
+  .zettel { padding: 20px 16px; }
+  .wahl { grid-template-columns: 1fr 1fr; }
+}
