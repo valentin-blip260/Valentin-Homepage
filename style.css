@@ -2,7 +2,7 @@
    Große Schrift und starker Kontrast, damit alles gut lesbar ist. */
 :root {
   --navy: #1b2b44;
-  --navy-soft: #34465f;
+  --navy-soft: #2a3a52;
   --paper: #fbfaf7;
   --tint: #eef0ee;
   --sand: #f5ecdf;       /* warmer Elbstrand */
@@ -16,7 +16,7 @@
   --rund-mittel: 14px;   /* Flächen: Kacheln, Kästen, Fotorahmen */
   --rund-voll: 999px;    /* Knöpfe */   /* wie der Leuchtturm, sparsam eingesetzt */
   --text: #1a1a1a;
-  --muted: #444;
+  --muted: #2e2e2e;
   --serif: "Libre Baskerville", Georgia, "Times New Roman", serif;
   --sans: "Source Sans 3", "Segoe UI", Arial, sans-serif;
 }
@@ -68,7 +68,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--navy); }
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  opacity: 0.8;
+  color: #f3b57a;
 }
 nav { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-left: auto; }
 .header-ship { width: 72px; height: auto; display: block; }
@@ -179,37 +179,21 @@ h2 { font-size: 1.8rem; margin: 0 0 10px; }
 .services h3 { margin: 4px 0 4px; font-size: 1.3rem; line-height: 1.3; }
 .services p { margin: 0; color: var(--muted); }
 
-/* Über mich: Foto links, Text rechts, Eckdaten als ruhige Zeile */
+/* Über mich: nur Text, Eckdaten als ruhige Zeile */
 .ueber { background: var(--himmel); }
-.ueber-inner { display: grid; grid-template-columns: 300px 1fr; gap: 56px; align-items: start; }
-.ueber-foto { margin: 0 14px 14px 0; position: relative; }
-.ueber-foto::after {
-  content: ""; position: absolute; inset: 14px -14px -14px 14px;
-  border: 2px solid #e8995a; border-radius: var(--rund-mittel); z-index: 0;
-}
-.ueber-foto .foto-rahmen { position: relative; z-index: 1; }
-.foto-rahmen {
-  aspect-ratio: 4 / 5;
-  border-radius: var(--rund-mittel);
-  background: #fff;
-  box-shadow: 0 0 0 1px rgba(27,43,68,0.15);
-  display: flex; align-items: center; justify-content: center; text-align: center;
-  font-family: var(--serif); color: var(--muted);
-  overflow: hidden;
-}
-.foto-rahmen img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ueber-inner { max-width: 760px; }
 .brief p { margin: 0 0 18px; }
 .fakten {
   margin: 28px 0 0; padding: 18px 0;
   border-top: 1px solid rgba(27,43,68,0.2); border-bottom: 1px solid rgba(27,43,68,0.2);
   display: flex; flex-wrap: wrap; gap: 14px 36px;
 }
-.fakten dt { font-size: 0.8rem; color: var(--muted); }
+.fakten dt { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
 .fakten dd { margin: 0; font-family: var(--serif); font-size: 1.1rem; color: var(--navy); }
 .gruss { font-family: var(--serif); font-style: italic; font-size: 1.5rem; color: var(--navy); margin: 26px 0 0 !important; }
 
 @media (max-width: 760px) {
-  .hilfe-inner, .ueber-inner { grid-template-columns: 1fr; gap: 32px; }
+  .hilfe-inner { grid-template-columns: 1fr; gap: 32px; }
   /* auf dem Handy: erst die Liste, dann der Aufruf */
   .hilfe-inner { display: flex; flex-direction: column; gap: 0; }
   .hilfe-kopf { display: contents; }
@@ -220,7 +204,6 @@ h2 { font-size: 1.8rem; margin: 0 0 10px; }
   .service-icon svg { width: 34px; height: 34px; }
   .services h3 { font-size: 1.15rem; margin-top: 2px; }
   .services p { font-size: 0.95rem; }
-  .ueber-foto { max-width: 220px; }
   .fakten { display: grid; grid-template-columns: 1fr 1fr; }
 }
 
@@ -267,10 +250,10 @@ a.btn.revealed { font-size: 1.2rem; overflow-wrap: anywhere; max-width: 100%; }
   background: var(--navy);
   color: #fff;
   padding: 28px 0;
-  font-size: 0.85rem;
+  font-size: 0.95rem;
   text-align: center;
 }
-.site-footer p { margin: 0; opacity: 0.85; }
+.site-footer p { margin: 0; }
 
 /* Handy */
 @media (max-width: 760px) {
@@ -291,7 +274,7 @@ a.btn.revealed { font-size: 1.2rem; overflow-wrap: anywhere; max-width: 100%; }
    Eine dunkle Schicht darüber hält den Text gut lesbar. */
 .has-photo { background-size: cover; background-repeat: no-repeat; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,0.55); }
 .has-photo h1, .has-photo h2 { color: #fff; }
-.has-photo .lead, .has-photo .intro-call, .has-photo .section-lead { color: rgba(255,255,255,0.92); }
+.has-photo .lead, .has-photo .intro-call, .has-photo .section-lead { color: #fff; }
 .has-photo a { color: #fff; }
 .has-photo a:focus-visible { outline-color: #f3b57a; }
 
@@ -299,7 +282,7 @@ a.btn.revealed { font-size: 1.2rem; overflow-wrap: anywhere; max-width: 100%; }
   border-bottom: 0;
   padding: 96px 0 88px;
   background-image:
-    linear-gradient(90deg, rgba(20,32,52,0.88) 0%, rgba(20,32,52,0.6) 45%, rgba(20,32,52,0.05) 100%),
+    linear-gradient(90deg, rgba(20,32,52,0.9) 0%, rgba(20,32,52,0.72) 45%, rgba(20,32,52,0.1) 100%),
     url("bilder/elbufer.jpg");
   background-position: center 60%;
 }
@@ -317,26 +300,26 @@ a.btn.revealed { font-size: 1.2rem; overflow-wrap: anywhere; max-width: 100%; }
 .contact.has-photo {
   padding: 96px 0;
   background-image:
-    linear-gradient(rgba(16,22,34,0.45), rgba(16,22,34,0.7)),
+    linear-gradient(rgba(16,22,34,0.74), rgba(16,22,34,0.84)),
     url("bilder/maler.jpg");
   background-position: center 45%;
 }
-.has-photo .contact-list { border-top-color: rgba(255,255,255,0.35); }
-.has-photo .contact-list > div { border-bottom-color: rgba(255,255,255,0.35); }
+.has-photo .contact-list { border-top-color: rgba(255,255,255,0.5); }
+.has-photo .contact-list > div { border-bottom-color: rgba(255,255,255,0.5); }
 .has-photo .contact-list dt { color: #f3b57a; }
 
 @media (max-width: 760px) {
   .intro.has-photo {
     padding: 56px 0;
     background-image:
-      linear-gradient(rgba(20,32,52,0.62), rgba(20,32,52,0.82)),
+      linear-gradient(rgba(20,32,52,0.78), rgba(20,32,52,0.88)),
       url("bilder/elbufer-klein.jpg");
     background-position: 95% center;
   }
   .contact.has-photo {
     padding: 64px 0;
     background-image:
-      linear-gradient(rgba(16,22,34,0.55), rgba(16,22,34,0.78)),
+      linear-gradient(rgba(16,22,34,0.76), rgba(16,22,34,0.86)),
       url("bilder/maler-klein.jpg");
   }
 }
@@ -399,7 +382,7 @@ a.btn.revealed { font-size: 1.2rem; overflow-wrap: anywhere; max-width: 100%; }
   96% { opacity: 0.5; }
 }
 @media (max-width: 760px) {
-  .lichter { -webkit-mask-image: none; mask-image: none; opacity: 0.7; }
+  .lichter { -webkit-mask-image: none; mask-image: none; opacity: 0.4; }
   .lichter span { background-position: 95% center; }
   .lichter span:nth-child(1) { background-image: url("bilder/licht-1-klein.jpg"); }
   .lichter span:nth-child(2) { background-image: url("bilder/licht-2-klein.jpg"); }
@@ -409,4 +392,22 @@ a.btn.revealed { font-size: 1.2rem; overflow-wrap: anywhere; max-width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   .lichter span { animation: none; opacity: 0.6; }
+}
+
+/* Entwurf: sehr starker Kontrast */
+:root { --navy: #0e1a2e; --muted: #111; --text: #000; --paper: #fff; --sand: #f8f1e6; --himmel: #edf3f7; }
+body { font-weight: 500; }
+.services h3, .promises strong, h2 { font-weight: 700; }
+.intro.has-photo { background-image: linear-gradient(90deg, rgba(12,20,34,0.94) 0%, rgba(12,20,34,0.85) 50%, rgba(12,20,34,0.35) 100%), url("bilder/elbufer.jpg"); }
+.contact.has-photo { background-image: linear-gradient(rgba(10,14,22,0.88), rgba(10,14,22,0.92)), url("bilder/maler.jpg"); }
+.cta-line, .hero-title span { color: #ffc993; }
+.btn-primary { background: #ffc993; border-color: #ffc993; color: #0e1a2e !important; font-weight: 700; }
+.btn-secondary { border-color: #fff; border-width: 3px; font-weight: 700; }
+.service-icon svg, .promise-icon svg { stroke: #ffc993; stroke-width: 1.9; }
+.promises .promise-icon svg { stroke: var(--navy); }
+.has-photo .contact-list dt { color: #ffc993; }
+@media (max-width: 760px) {
+  .intro.has-photo { background-image: linear-gradient(rgba(12,20,34,0.88), rgba(12,20,34,0.94)), url("bilder/elbufer-klein.jpg"); }
+  .contact.has-photo { background-image: linear-gradient(rgba(10,14,22,0.88), rgba(10,14,22,0.92)), url("bilder/maler-klein.jpg"); }
+  .lichter { opacity: 0.25; }
 }
